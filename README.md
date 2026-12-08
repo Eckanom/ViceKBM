@@ -1,0 +1,54 @@
+# Vice KBM
+
+Keyboard & mouse for GTA VI on CNF Larp builds.
+
+![version](https://img.shields.io/badge/version-2026.12.08-ff2e88) ![languages](https://img.shields.io/badge/languages-13-ff8a3d)
+
+## What it does
+
+- **Keyboard & mouse play.** Direct mouse camera, plus the mouse in menus, on the map, in the weapon and radio wheels, in lock puzzles and when fishing.
+- **Keyboard prompts.** On-screen prompts show keyboard keys instead of controller buttons.
+- **KEYBOARD tab in Settings.** Every function is listed with its key and a second key, and you can change them in the game.
+- **Vice KBM takes over.** The build's own keyboard & mouse and other control mods are turned off, so every key does what the KEYBOARD page says. A controller still works.
+- **Every game language.** Works in all of the game's languages. The setup also comes in 13 languages: English, Russian, German, French, Italian, Spanish, Portuguese, Polish, Turkish, Japanese, Korean, and Simplified and Traditional Chinese.
+
+## Install
+
+1. Download `ViceKBM-Setup.exe` from [Releases](../../releases).
+2. Close the game and run the setup.
+3. **GAME FOLDER:** the folder with `game_scarlett_master.exe`.
+   **BUILD FOLDER:** the folder with `bin\larp.exe`.
+4. Press **INSTALL**, then **PLAY**.
+
+To update, run the new setup and press **REINSTALL / UPDATE**. Your keys stay.
+**UNINSTALL** puts every changed file back.
+
+## Default controls
+
+| Key | Action |
+| --- | --- |
+| Mouse | Camera |
+| Left / right button | Shoot / aim |
+| Middle button | Look behind |
+| W A S D | Move, drive |
+| Shift / Space | Sprint / jump |
+| Ctrl / Q | Crouch / cover |
+| E / F | Interact / enter vehicle |
+| R | Reload |
+| Tab | Weapon wheel: the mouse picks, the wheel changes the item, 1 and 2 use the items |
+| B / M / Z | Phone / map / objectives |
+| Q (in a vehicle) | Radio: the arrows pick the station, the wheel goes to the next / previous one |
+| Mouse wheel (car) | Throttle in 25 % steps (braking resets it) |
+| Enter / Space, Backspace, Esc | Select, back, pause menu |
+
+Change any key in the setup (**KEY BINDINGS**) or in the game (**Settings > KEYBOARD**). Changes apply within half a second, even while the game runs.
+
+## Documentation
+
+- `README.txt`: full documentation in English, including the environment variable options.
+- `README-<language>.txt`: help in each of the 13 languages. The setup's **HELP** button shows the same text.
+
+## Notes
+
+- **Game version:** made for the game version with image `b99f876b74d4a77f`. The mod checks the game code before every change; anything that doesn't match stays off.
+- **Keycap icons:** the setup changes about 100 KB in the game's `data.rpf`. The original bytes are kept beside it and **UNINSTALL** restores them. With a different `data.rpf` the icons are skipped.
