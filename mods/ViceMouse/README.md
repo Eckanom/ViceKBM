@@ -8,14 +8,14 @@ The keyboard stays exactly as your build has it (its `controls.ini` / **F10 → 
 
 ## Download
 
-From the [Vice Mouse 2026.12.10 release](https://github.com/Eckanom/ViceKBM/releases/tag/vice-mouse-v2026.12.10):
+Click a file to download it, or take it from this folder:
 
 | File | What it is |
 | --- | --- |
-| `ViceMouse.dll` | The mod |
-| `ViceMouse.ini` | Optional settings file |
-| `ViceMouse-<version>.zip` | Both of the above plus this guide as `README.txt` |
-| `SHA256SUMS.txt` | Checksums |
+| [`ViceMouse.dll`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse.dll) | The mod |
+| [`ViceMouse.ini`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse.ini) | Optional settings file |
+| [`ViceMouse-2026.12.10.zip`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse-2026.12.10.zip) | DLL + ini + this guide as `README.txt` |
+| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Checksums |
 
 ## What it does
 

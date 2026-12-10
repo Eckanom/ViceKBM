@@ -8,13 +8,13 @@ The Xbox build hides the Exit row in the pause menu, and quitting reloads your l
 
 ## Download
 
-From the [Vice Exit 2026.12.10 release](https://github.com/Eckanom/ViceKBM/releases/tag/vice-exit-v2026.12.10):
+Click a file to download it, or take it from this folder:
 
 | File | What it is |
 | --- | --- |
-| `ViceExit.dll` | The mod |
-| `ViceExit-<version>.zip` | The DLL plus this guide as `README.txt` |
-| `SHA256SUMS.txt` | Checksums |
+| [`ViceExit.dll`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceExit/ViceExit.dll) | The mod |
+| [`ViceExit-2026.12.10.zip`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceExit/ViceExit-2026.12.10.zip) | DLL + this guide as `README.txt` |
+| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Checksums |
 
 ## What it does
 

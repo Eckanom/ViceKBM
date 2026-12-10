@@ -49,8 +49,8 @@ Don't need the full setup? These two mods are single DLLs you drop into the buil
 
 | Mod | What it does | Guide | Download |
 | --- | --- | --- | --- |
-| **Vice Mouse** | Native PC mouse only. The build's keyboard stays as it is. | [mods/ViceMouse](mods/ViceMouse/README.md) | [Release](https://github.com/Eckanom/ViceKBM/releases/tag/vice-mouse-v2026.12.10) |
-| **Vice Exit** | Brings back **Exit** in Pause > Game. Yes closes the game. | [mods/ViceExit](mods/ViceExit/README.md) | [Release](https://github.com/Eckanom/ViceKBM/releases/tag/vice-exit-v2026.12.10) |
+| **Vice Mouse** | Native PC mouse only. The build's keyboard stays as it is. | [mods/ViceMouse](mods/ViceMouse/README.md) | [ViceMouse.dll](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse.dll) |
+| **Vice Exit** | Brings back **Exit** in Pause > Game. Yes closes the game. | [mods/ViceExit](mods/ViceExit/README.md) | [ViceExit.dll](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceExit/ViceExit.dll) |
 
 Vice Mouse and Vice Exit work together. Vice KBM already includes both, so with `ViceKBM.dll` in the same `mods` folder they stay off.
 
