@@ -2,7 +2,7 @@
 
 Keyboard & mouse for GTA VI on CNF Larp builds.
 
-![version](https://img.shields.io/badge/version-2026.12.08-ff2e88) ![languages](https://img.shields.io/badge/languages-13-ff8a3d)
+![version](https://img.shields.io/badge/version-2026.12.11-ff2e88) ![languages](https://img.shields.io/badge/languages-13-ff8a3d)
 
 ## What it does
 
@@ -14,7 +14,7 @@ Keyboard & mouse for GTA VI on CNF Larp builds.
 
 ## Install
 
-1. Download `ViceKBM-Setup.exe` from [Releases](../../releases).
+1. Download [`ViceKBM-Setup.exe`](https://github.com/Eckanom/ViceKBM/raw/main/ViceKBM-Setup.exe) (or [`ViceKBM-2026.12.11.zip`](https://github.com/Eckanom/ViceKBM/raw/main/ViceKBM-2026.12.11.zip): the setup plus the README files). What's new: [RELEASE_NOTES.md](RELEASE_NOTES.md).
 2. Close the game and run the setup.
 3. **GAME FOLDER:** the folder with `game_scarlett_master.exe`.
    **BUILD FOLDER:** the folder with `bin\larp.exe`.
@@ -63,3 +63,6 @@ Vice Mouse and Vice Exit work together. Vice KBM already includes both, so with 
 
 - **Game version:** made for the game version with image `b99f876b74d4a77f`. The mod checks the game code before every change; anything that doesn't match stays off.
 - **Keycap icons:** the setup changes about 100 KB in the game's `data.rpf`. The original bytes are kept beside it and **UNINSTALL** restores them. With a different `data.rpf` the icons are skipped.
+- **Button prompts:** the keycaps replace the Xbox button pictures, so the setup sets the build to Xbox prompts. On a build where it can't, set the build's button prompts to Xbox (**F10**); PlayStation or auto may draw over the keys.
+- **Car camera:** stays where you turn it with the mouse. `VICE_KBM_AUTO_CENTER=1` brings back the game's swing-back behind the car.
+- **Setup problems:** if the setup fails, it writes the details to `%LOCALAPPDATA%\ViceKBM\setup-error.log`. Please attach that file to a bug report.
