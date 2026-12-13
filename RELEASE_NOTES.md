@@ -1,67 +1,111 @@
-# Vice KBM 2026.12.13
+# Vice KBM 2026.12.13 — play GTA VI like a PC game
 
-Keyboard and mouse for GTA VI on CNF Larp / VODKA builds. This is the biggest update so far. It is mostly about one rule: **the icon on the screen is the key that does the action.**
+**Keyboard and mouse for GTA VI on CNF Larp and VODKA builds.** No stick emulation, no guessing which button does what: the mouse turns the camera directly, and **the icon on the screen is the key that does the action.**
 
-## Downloads
+This is the biggest update so far. The prompts were rebuilt from the ground up, the camera got free in places where it used to fight you, and a new optional mod joins the family.
+
+> **Just want to play?** Download **ViceKBM-Setup.exe**, press **INSTALL**, then **PLAY**. That's it.
+
+---
+
+## 🎮 What's new in 2026.12.13
+
+### The screen tells the truth
+- **Every bindable key has its own icon.** Rebind a key and every prompt for it shows the new key.
+- **Hold keys are marked.** A pink dot in the corner tells you to hold, and a pink frame fills up while you do.
+- **Keys and controller, live.** Grab a pad and the prompts turn into Xbox icons — even the ones already on screen. Touch the keyboard or mouse and they're keys again.
+- **Clean text.** Keys inside a sentence are written in bold, so they no longer cover the next word. SPACE, SHIFT and CTRL get the room they need, and the map hints line up in one column.
+- **`data.rpf` is no longer touched.** The icons are swapped in memory. If an older version changed the file, the setup puts the original bytes back.
+
+### Keys that make sense
+- **Q / E change tabs everywhere.** Ctrl goes back, Backspace still works.
+- **E grabs things:** items in the fridge and at food stands, and radios standing in the world.
+- **Phone camera:** the mouse wheel zooms, the left button takes the photo.
+- **Wardrobe:** Shift renames an outfit. (The phone camera and wardrobe keys were off before — please confirm if you had that bug.)
+
+### A camera that's on your side
+- **Wardrobe, barber and shower:** turn the camera freely with the mouse. It stays out of walls, and **V** switches the distance.
+- **Aiming and the C view** no longer lock the camera or throw it back.
+- **The car camera stays where you point it.**
+
+### Radio and markers
+- **The radio stays open while you hold the key.** Arrows pick a station, the wheel flips through them.
+- **Marker view:** Q / E step through the markers, and the camera holds on to a marker for a moment instead of sliding off it.
+
+### Fixes
+- Touching a controller once no longer brings the build's own keys back.
+- Movement keys keep working after a call or a menu.
+- **VODKA:** one button in the setup switches between VODKA's own controls and Vice KBM.
+
+### 13 languages
+The setup, the help and the in-game KEYBOARD page speak all 13 languages of the game.
+
+---
+
+## 🧩 The mods
+
+### Vice KBM — the full package
+Everything you need to play with keyboard and mouse, with an installer that sets it all up.
+
+- **Direct mouse camera.** Raw mouse movement turns the camera, with no acceleration and no stick feel.
+- **The mouse everywhere:** menus (point, click, scroll), the map (cursor, waypoints, zoom, hold the middle button to turn the map camera), the weapon wheel (point at a slot, the wheel changes the item, 1 / 2 use items), the radio, the phone, lock puzzles (the mouse moves the pick) and fishing (hold the right button and circle to reel).
+- **Driving:** the mouse wheel sets the throttle in 25 % steps, and braking resets it.
+- **Planes and helicopters, swimming, parachutes** — all on the keyboard.
+- **KEYBOARD tab in the game's Settings:** every action, its key and a second key. Change them while you play; the game picks them up within half a second.
+- **Takes over cleanly.** The build's own keyboard & mouse and other input mods are switched off so nothing fights over your keys. **UNINSTALL** turns them all back on. A controller works at any time.
+- **Already includes Vice Mouse and Vice Exit.**
+- The full layout: [CONTROLS.md](https://github.com/Eckanom/ViceKBM/blob/main/CONTROLS.md).
+
+### Vice Mouse — just the mouse
+Happy with your build's keyboard layout but want a real PC mouse? Drop in one DLL and keep everything else as it is.
+- Direct camera, fire / aim / look behind on the mouse buttons, and the mouse in menus, the map, the wheels, the radio, the phone (now with camera zoom), lock puzzles and fishing.
+- Sensitivity, car camera and cursor in `ViceMouse.ini`.
+- [Guide](https://github.com/Eckanom/ViceKBM/blob/main/mods/ViceMouse/README.md)
+
+### Vice Exit — a real EXIT GAME
+The Xbox build hides **Exit**, and quitting only reloads your save. Vice Exit brings the row back in **Pause > Game**: say **Yes** and the game closes. New Game, Load and Save stay untouched.
+- [Guide](https://github.com/Eckanom/ViceKBM/blob/main/mods/ViceExit/README.md)
+
+### Vice Mercy — new: a second chance
+One bad night shouldn't wreck everything. With Vice Mercy, **Jason and Lucia's relationship and your criminal profile fall five times slower.**
+- Gains and story changes are untouched. A bad profile is still possible — it just takes longer.
+- Tune it in `ViceMercy.ini` (`RelationshipLoss`, `ProfileLoss`, 0–100 %), even while the game runs.
+- [Guide](https://github.com/Eckanom/ViceKBM/blob/main/mods/ViceMercy/README.md)
+
+**What goes together:** Vice KBM already contains Vice Mouse and Vice Exit, so you don't need those two with it. Vice Mercy works with any of them.
+
+---
+
+## 📦 Downloads
 
 | File | What it is |
 |---|---|
-| **ViceKBM-Setup.exe** | The full mod with an installer. Start here. |
+| **ViceKBM-Setup.exe** | The full mod with an installer. **Start here.** |
 | ViceKBM-2026.12.13.zip | The same installer with the help in 13 languages. |
-| ViceKBM-manual-2026.12.13.zip | The same mod without an installer: copy the files into the `mods` folder yourself. |
+| ViceKBM-manual-2026.12.13.zip | The full mod without an installer: copy the `mods` folder yourself. |
 | ViceMouse-2026.12.13.zip | Only the mouse. The keyboard stays as your build has it. |
 | ViceExit-2026.12.13.zip | Only the EXIT GAME row in the pause menu. |
-| ViceMercy-2026.12.13.zip | Optional gameplay mod: relationship and criminal profile fall five times slower. |
+| ViceMercy-2026.12.13.zip | The relationship and criminal profile fall five times slower. |
+| SHA256SUMS.txt | Checksums. |
 
-**What goes together:** ViceKBM already contains ViceMouse and ViceExit, so you do not need those two with it. ViceMercy works with any of them.
+## ⚙️ Install and update
 
-## Update
+**New install:** close the game, run **ViceKBM-Setup.exe**, check the two folders (the setup finds them on its own), press **INSTALL**, then **PLAY**.
 
-Close the game, start the new setup and press **REINSTALL / UPDATE**. Your keys stay.
+**Update:** close the game, run the new setup and press **REINSTALL / UPDATE**. **Your keys stay.**
 
-All keys: see **[CONTROLS.md](https://github.com/Eckanom/ViceKBM/blob/main/CONTROLS.md)**.
+**Single mods:** copy the DLL (and its `.ini`) from the zip into your build's `mods` folder. Remove a mod by deleting its files.
 
-## What is new
+## 🔎 Good to know
 
-**Prompts and icons**
-- `data.rpf` is no longer changed. The icons are swapped in memory, and the setup puts back what older versions had changed.
-- Prompts switch between keys and Xbox icons while you play, depending on what you use, also the ones already on screen.
-- Every key you can bind has its own icon.
-- A key you have to **hold** has a pink dot in its corner, and a pink frame shows the progress.
-- Keys inside a sentence are written as bold text, so they no longer cover the next word.
-- SPACE, SHIFT and CTRL get the room they need: no more covered captions, and the hints on the map stand in one column.
+- Made for the game image `b99f876b74d4a77f`. The mods check the game code before every change; anything that doesn't match stays off, so nothing breaks.
+- Mostly played and tested on VODKA. The newest parts (phone camera zoom, and the fresh builds of Vice Mouse and Vice Exit) are brand new — tell me if something is off.
 
-**Keys**
-- Q / E change tabs everywhere. Ctrl goes back, Backspace still works.
-- E takes the item in the fridge and at food stands, and opens radios standing in the world.
-- The keys shown in the phone camera and in the wardrobe should now do what they say (left button takes the photo, Shift renames an outfit). Please confirm if you had this bug.
-- The mouse wheel zooms in the phone camera.
+**Known problems:**
+- The mouse does not aim in the TV mini games yet.
+- There is no key for nitrous yet.
+- Now and then the mouse camera stays still for a while after a shop menu.
 
-**Camera**
-- Wardrobe, barber and shower: the mouse turns the camera freely, it keeps out of walls, and V changes the distance.
-- Aiming and the C view no longer lock the camera or throw it back.
-- The car camera stays where you turn it.
+**Found a bug?** Send the log (`logs\play.log` on CNF Larp, the launcher log on VODKA) and say where in the game it happened.
 
-**Radio and markers**
-- The radio stays open while you hold the key. Arrows pick a station, the mouse wheel changes it.
-- In the marker view Q / E step through the markers, and the mouse holds on to one for a moment instead of slipping off.
-
-**Fixes**
-- Touching a controller once no longer brings the build's own keys back.
-- Movement keys keep working after a call or a menu.
-- VODKA: a button in the setup switches between VODKA's own controls and Vice KBM.
-
-**Languages:** the setup, the help and the KEYBOARD page are in all 13 languages of the game.
-
-## Good to know
-
-- Made for the game image `b99f876b74d4a77f`. The mod checks the game code before every change. What does not match stays off.
-- Mostly played and tested on VODKA. The last additions (phone camera zoom, and the new builds of ViceMouse and ViceExit) are fresh, so please tell me if something is off.
-- **Known problems:** the mouse does not aim in the TV mini games yet, there is no key for nitrous yet, and now and then the mouse camera stays still for a while after a shop menu.
-- Found a bug? Send the log (`logs\play.log` on CNF Larp, the launcher log on VODKA) and say where in the game it happened.
-
-Thanks to everyone who tests and writes. Many of these fixes started as one of your comments.
-
-## Checksums (SHA-256)
-
-See `SHA256SUMS.txt`.
+Thanks to everyone who tests and writes. Many of these fixes started as one of your comments. ❤️
