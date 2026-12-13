@@ -8,13 +8,7 @@ The Xbox build hides the Exit row in the pause menu, and quitting reloads your l
 
 ## Download
 
-Click a file to download it, or take it from this folder:
-
-| File | What it is |
-| --- | --- |
-| [`ViceExit.dll`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceExit/ViceExit.dll) | The mod |
-| [`ViceExit-2026.12.10.zip`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceExit/ViceExit-2026.12.10.zip) | DLL + this guide as `README.txt` |
-| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Checksums |
+Take **`ViceExit-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceExit-2026.12.13.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.13/ViceExit-2026.12.13.zip)). It contains `ViceExit.dll` and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
 
 ## What it does
 
@@ -29,7 +23,7 @@ Click a file to download it, or take it from this folder:
 1. **Close the game.**
 2. Open your **build folder** – the one that contains `bin`, `data` and `cache` (and `bin\larp.exe`).
 3. Open the `mods` folder there. If there is none, create a folder named `mods`.
-4. Copy `ViceExit.dll` into it.
+4. Copy `ViceExit.dll` from the zip into it.
 5. Start the game as usual.
 
 ```
@@ -63,7 +57,7 @@ set VICE_EXIT_MOUSE=0
 
 ## Good to know
 
-- **Works together with** [Vice Mouse](../ViceMouse/README.md) in the same `mods` folder.
+- **Works together with** [Vice Mouse](../ViceMouse/README.md) and [Vice Mercy](../ViceMercy/README.md) in the same `mods` folder.
 - **Stays off** when `ViceKBM.dll` is in the same `mods` folder (Vice KBM has Exit already).
 - **Stays off** when `MenuFocus.dll` is in the same `mods` folder. Set `VICE_EXIT_MOUSE=1` to force it on.
 - **Game version:** made for the game image `b99f876b74d4a77f`. Anything that does not match stays off.
@@ -75,7 +69,3 @@ set VICE_EXIT_MOUSE=0
 | No Exit row | Is the DLL in `<build>\mods\` (not in `bin`)? Does `play.log` have `Vice Exit:` lines? |
 | Log says `Vice Exit: off - ViceKBM.dll is in the same mods folder` | Nothing to do – Vice KBM already has Exit. Remove one of them. |
 | Log says `Vice Exit declined: no game image` | Different game version. The mod stays off so it can't break anything. |
-
-## Checksum
-
-See [`SHA256SUMS.txt`](SHA256SUMS.txt).

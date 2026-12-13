@@ -8,14 +8,7 @@ The keyboard stays exactly as your build has it (its `controls.ini` / **F10 → 
 
 ## Download
 
-Click a file to download it, or take it from this folder:
-
-| File | What it is |
-| --- | --- |
-| [`ViceMouse.dll`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse.dll) | The mod |
-| [`ViceMouse.ini`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse.ini) | Optional settings file |
-| [`ViceMouse-2026.12.10.zip`](https://github.com/Eckanom/ViceKBM/raw/main/mods/ViceMouse/ViceMouse-2026.12.10.zip) | DLL + ini + this guide as `README.txt` |
-| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Checksums |
+Take **`ViceMouse-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceMouse-2026.12.13.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.13/ViceMouse-2026.12.13.zip)). It contains `ViceMouse.dll`, `ViceMouse.ini` (optional settings) and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
 
 ## What it does
 
@@ -29,7 +22,7 @@ Click a file to download it, or take it from this folder:
 | Radio | Point at a station; the mouse wheel steps next / previous |
 | Map | The cursor follows the mouse, click = waypoint, drag = pan, wheel = zoom, hold middle button = turn the map camera |
 | Menus | Point and click; tabs, sliders and lists scroll with the wheel |
-| Phone | The mouse wheel scrolls |
+| Phone | The mouse wheel scrolls; in the phone camera it zooms |
 | Lock puzzles | The mouse moves the pick, left button acts |
 | Fishing | Hold the right button and circle the mouse to reel |
 
@@ -38,7 +31,7 @@ Click a file to download it, or take it from this folder:
 1. **Close the game.**
 2. Open your **build folder** – the one that contains `bin`, `data` and `cache` (and `bin\larp.exe`).
 3. Open the `mods` folder there. If there is none, create a folder named `mods`.
-4. Copy `ViceMouse.dll` into it. Copy `ViceMouse.ini` too if you want to change settings.
+4. Copy `ViceMouse.dll` from the zip into it. Copy `ViceMouse.ini` too if you want to change settings.
 5. Start the game as usual.
 
 The result should look like this:
@@ -93,6 +86,7 @@ set VICE_MOUSE_LARP_SENS=0.002
 - **The build's own mouse is not used** while Vice Mouse runs (its mouse camera, mouse buttons and map mouse). A controller still works.
 - **Works together with** [Vice Exit](../ViceExit/README.md) in the same `mods` folder.
 - **Stays off** when `ViceKBM.dll` or `MenuFocus.dll` is in the same `mods` folder.
+- **Works with** [Vice Mercy](../ViceMercy/README.md).
 
 ## Troubleshooting
 
@@ -102,7 +96,3 @@ set VICE_MOUSE_LARP_SENS=0.002
 | Log says `Vice Mouse: off - ViceKBM.dll is in the same mods folder` | Remove `ViceKBM.dll` or use Vice KBM alone – it already has the mouse. |
 | Log says `Vice Mouse declined: no game image` | Different game version. The mod stays off so it can't break anything. |
 | Camera too fast / slow | Change `LARP_SENS` in `ViceMouse.ini` and restart the game. |
-
-## Checksum
-
-See [`SHA256SUMS.txt`](SHA256SUMS.txt).

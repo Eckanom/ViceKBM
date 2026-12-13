@@ -1,79 +1,66 @@
-# Vice KBM 2026.12.11
+# Vice KBM 2026.12.13
 
-Keyboard & mouse for GTA VI on CNF Larp builds.
+Keyboard and mouse for GTA VI on CNF Larp / VODKA builds. This is the biggest update so far. It is mostly about one rule: **the icon on the screen is the key that does the action.**
 
-## Download
+## Downloads
 
-- **ViceKBM-Setup.exe**: the setup. It's a single file with everything included.
-- **ViceKBM-2026.12.11.zip**: the setup plus `README.txt` and `README-<language>.txt` in 13 languages.
+| File | What it is |
+|---|---|
+| **ViceKBM-Setup.exe** | The full mod with an installer. Start here. |
+| ViceKBM-2026.12.13.zip | The same installer with the help in 13 languages. |
+| ViceKBM-manual-2026.12.13.zip | The same mod without an installer: copy the files into the `mods` folder yourself. |
+| ViceMouse-2026.12.13.zip | Only the mouse. The keyboard stays as your build has it. |
+| ViceExit-2026.12.13.zip | Only the EXIT GAME row in the pause menu. |
+| ViceMercy-2026.12.13.zip | Optional gameplay mod: relationship and criminal profile fall five times slower. |
 
-## Highlights
+**What goes together:** ViceKBM already contains ViceMouse and ViceExit, so you do not need those two with it. ViceMercy works with any of them.
 
-- **Full keyboard & mouse play.** Direct mouse camera, plus the mouse in menus, on the map, in the weapon and radio wheels, in lock puzzles and when fishing.
-- **Keyboard prompts.** On-screen prompts show keycaps instead of controller buttons.
-- **KEYBOARD tab in the game's Settings.** Every function is listed with its key and a second key, and you can change them right there.
-- **Vice KBM takes over on every CNF Larp build.** The build's own keyboard & mouse, its `controls.ini` and other control mods are turned off. UNINSTALL turns them back on. A controller still works.
-- **Setup in the game's 13 languages:** English, Russian, German, French, Italian, Spanish, Portuguese, Polish, Turkish, Japanese, Korean, and Simplified and Traditional Chinese. A HELP window describes the features, installation, default controls and settings.
+## Update
 
-## New in this version
+Close the game, start the new setup and press **REINSTALL / UPDATE**. Your keys stay.
 
-- **Car camera:**
-  - it now stays where you turn it with the mouse; the setup turns the build's auto-centering off;
-  - `VICE_KBM_AUTO_CENTER=1` brings back the game's behaviour (the camera swings back behind the car, `VICE_KBM_CAMERA_HOLD_MS` sets the wait).
-- **Button prompts:** the keycaps take the place of the Xbox button pictures, so the setup's launch lines set the build to Xbox prompts. On a build without them, set its button prompts to Xbox (**F10**); PlayStation or auto may draw over the keys.
-- **Setup:**
-  - if something goes wrong, the setup says so and keeps running;
-  - the details go to `%LOCALAPPDATA%\ViceKBM\setup-error.log`. Please send that file with a bug report;
-  - it tells you when the chosen build folder has no emulator `.exe`.
+All keys: see **[CONTROLS.md](https://github.com/Eckanom/ViceKBM/blob/main/CONTROLS.md)**.
 
-## Earlier versions
+## What is new
 
-<details>
-<summary>2026.12.08</summary>
+**Prompts and icons**
+- `data.rpf` is no longer changed. The icons are swapped in memory, and the setup puts back what older versions had changed.
+- Prompts switch between keys and Xbox icons while you play, depending on what you use, also the ones already on screen.
+- Every key you can bind has its own icon.
+- A key you have to **hold** has a pink dot in its corner, and a pink frame shows the progress.
+- Keys inside a sentence are written as bold text, so they no longer cover the next word.
+- SPACE, SHIFT and CTRL get the room they need: no more covered captions, and the hints on the map stand in one column.
 
-- **Radio menu:**
-  - the arrow keys pick the station;
-  - the mouse wheel goes to the next or previous station;
-  - the mouse no longer turns the stick there.
-- **Weapon wheel:**
-  - the mouse wheel changes the item in the slot;
-  - **1** and **2** use the items;
-  - the prompts show scroll and 1 / 2 icons.
-- **In a car:**
-  - the mouse wheel sets the throttle in 25 % steps, and braking resets it;
-  - the camera goes back behind the car 3 s after the mouse stops.
-- **Map:** hold the middle button to turn the camera (twice as fast as before).
-- **KEYBOARD page:** FUNCTION | KEY | SECOND KEY table with the setup's categories, aligned right.
-- **Prompts:** smaller keycaps in list hints, and no rings behind the keycaps. BACKSPACE is shown only in menus; in play it is CTRL.
-- **Setup:** 13 languages, a HELP window, and support for builds without a launch script.
-- **Other game versions:** if `data.rpf` is a different version, the keycap prompts are left out and the game keeps its controller icons.
+**Keys**
+- Q / E change tabs everywhere. Ctrl goes back, Backspace still works.
+- E takes the item in the fridge and at food stands, and opens radios standing in the world.
+- The keys shown in the phone camera and in the wardrobe should now do what they say (left button takes the photo, Shift renames an outfit). Please confirm if you had this bug.
+- The mouse wheel zooms in the phone camera.
 
-</details>
+**Camera**
+- Wardrobe, barber and shower: the mouse turns the camera freely, it keeps out of walls, and V changes the distance.
+- Aiming and the C view no longer lock the camera or throw it back.
+- The car camera stays where you turn it.
 
-## Install
+**Radio and markers**
+- The radio stays open while you hold the key. Arrows pick a station, the mouse wheel changes it.
+- In the marker view Q / E step through the markers, and the mouse holds on to one for a moment instead of slipping off.
 
-1. Close the game.
-2. Run `ViceKBM-Setup.exe`.
-3. Choose the **game folder** (the one with `game_scarlett_master.exe`) and the **build folder** (the one with `bin\larp.exe`). Both are filled in automatically when the setup finds them.
-4. Press **INSTALL**, then **PLAY**.
+**Fixes**
+- Touching a controller once no longer brings the build's own keys back.
+- Movement keys keep working after a call or a menu.
+- VODKA: a button in the setup switches between VODKA's own controls and Vice KBM.
 
-- **Update:** run the new setup and press **REINSTALL / UPDATE**. Your key bindings are kept.
-- **Remove:** **UNINSTALL** restores every changed file.
+**Languages:** the setup, the help and the KEYBOARD page are in all 13 languages of the game.
 
-## Requirements and notes
+## Good to know
 
-- **Build:** a CNF Larp build. LARP v1.2 and later load mods themselves. Older builds get a small `winmm.dll` loader.
-- **Game version:** made for the version with image `b99f876b74d4a77f`. The mod checks the game code before every change, and anything that doesn't match stays off.
-- **Keycap icons:**
-  - The setup writes about 100 KB of changed bytes into the game's `data.rpf`, and only when the file is the expected version.
-  - The original bytes are kept beside it in `data.rpf.vice-kbm-icons.bak`, and UNINSTALL puts them back.
-- **Logs:** `<build>\logs\play.log`, lines starting with `Vice KBM:`.
-- **Setup errors:** `%LOCALAPPDATA%\ViceKBM\setup-error.log`.
+- Made for the game image `b99f876b74d4a77f`. The mod checks the game code before every change. What does not match stays off.
+- Mostly played and tested on VODKA. The last additions (phone camera zoom, and the new builds of ViceMouse and ViceExit) are fresh, so please tell me if something is off.
+- **Known problems:** the mouse does not aim in the TV mini games yet, there is no key for nitrous yet, and now and then the mouse camera stays still for a while after a shop menu.
+- Found a bug? Send the log (`logs\play.log` on CNF Larp, the launcher log on VODKA) and say where in the game it happened.
 
-## Known issues
-
-- **Mouse wheel in the phone:** scrolling is not confirmed to work yet.
-- **Radio arrow keys:** new in this version and not yet tested in game.
+Thanks to everyone who tests and writes. Many of these fixes started as one of your comments.
 
 ## Checksums (SHA-256)
 
