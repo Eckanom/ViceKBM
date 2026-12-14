@@ -4,7 +4,7 @@ Optional gameplay mod for GTA VI on CNF Larp and VODKA builds: **the relationshi
 
 ## Download
 
-Take **`ViceMercy-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceMercy-2026.12.13.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.13/ViceMercy-2026.12.13.zip)). It contains `ViceMercy.dll`, `ViceMercy.ini` and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
+Take **`ViceMercy-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceMercy-2026.12.14.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.14/ViceMercy-2026.12.14.zip)). It contains `ViceMercy.dll`, `ViceMercy.ini` and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
 
 ## What it does
 

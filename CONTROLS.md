@@ -11,7 +11,7 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 | W A S D | move |
 | Mouse | camera |
 | Left button | shoot / attack |
-| Right button | aim / block |
+| Right button | aim |
 | Space | jump, climb |
 | Shift | sprint |
 | Ctrl | crouch |
@@ -20,7 +20,7 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 | R | reload / melee |
 | Q | cover |
 | C or middle button | look behind |
-| Caps Lock | special ability |
+| Caps Lock | focus (special ability), also while driving |
 | Tab (hold) | weapon wheel |
 | B | phone |
 | M | map |
@@ -33,7 +33,7 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 
 **Aiming at a person:** Space greet, R or Ctrl antagonize.
 
-**Melee:** left button or R attack, right button block, F grapple, Space dodge.
+**Melee:** left button or R attack, hold Space to block, press Space just before a hit to counter, F grapple.
 
 ## Objectives and markers (hold Z or Y)
 
@@ -52,16 +52,16 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 | Mouse wheel | throttle in 25 % steps, braking resets it |
 | Space | handbrake |
 | F | get out |
-| E | horn |
+| E | horn, hold: nitrous where fitted |
 | R | door hit / kick |
 | Left / right button | shoot / focus on a person |
 | Q (hold) | radio |
-| C | look behind |
+| C or middle button | look behind |
 | H | headlights |
 | [ / ] | indicators |
-| Shift / Ctrl | lean forward / back |
+| Shift / Ctrl | lean forward / back; hold Shift: nitrous where fitted, no horn |
 | Alt | pedal faster on a bicycle |
-| Tab, B, M, Z | weapon wheel, phone, map, objectives |
+| Tab, B, M, Z or Y | weapon wheel, phone, map, objectives |
 
 **Planes and helicopters:** W / S throttle, A / D roll, Num 8 / Num 5 pitch, Num 4 / Num 6 yaw, H landing gear, F get out.
 
@@ -70,8 +70,8 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 | Where | Controls |
 |---|---|
 | Weapon wheel | the mouse picks, the mouse wheel changes the item, 1 and 2 use items |
-| Radio | arrows pick a station, the mouse wheel goes to the next / previous one |
-| Phone | arrows move, the mouse wheel scrolls |
+| Radio | arrows pick a station, the mouse wheel goes to the next / previous one, F changes the volume |
+| Phone | E answers a call or message, arrows move, the mouse wheel scrolls |
 | Phone camera | mouse wheel zooms, left button takes the photo |
 
 ## Menus, shops, map

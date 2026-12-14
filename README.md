@@ -2,7 +2,7 @@
 
 Keyboard & mouse for GTA VI on CNF Larp and VODKA builds.
 
-![version](https://img.shields.io/badge/version-2026.12.13-ff2e88) ![languages](https://img.shields.io/badge/languages-13-ff8a3d)
+![version](https://img.shields.io/badge/version-2026.12.14-ff2e88) ![languages](https://img.shields.io/badge/languages-13-ff8a3d)
 
 ## What it does
 
@@ -68,6 +68,9 @@ The most important ones:
 | R / Q | Reload / cover |
 | Tab (hold) | Weapon wheel |
 | B / M / Z (hold) | Phone / map / objectives and markers |
+| Caps Lock | Focus, also while driving |
+| Hold E or Shift (car) | Nitrous where fitted |
+| E on a notification | Answer a call or message |
 | Q / E in menus | Previous / next tab |
 | Ctrl or Backspace / Esc | Back / pause menu |
 
@@ -85,5 +88,5 @@ With `ViceKBM.dll` in the same `mods` folder, Vice Mouse and Vice Exit stay off 
 
 - **Game version:** made for the game image `b99f876b74d4a77f`. The mods check the game code before every change; anything that doesn't match stays off.
 - **`data.rpf` is no longer changed.** The icons are swapped in memory. If an older Vice KBM changed your `data.rpf`, run the new setup once: it puts the original bytes back.
-- **Known problems:** the mouse does not aim in the TV mini games yet, there is no key for nitrous yet, and now and then the mouse camera stays still for a while after a shop menu.
+- **Known problems:** the mouse does not aim in the TV mini games yet, and now and then the mouse camera stays still for a while after a shop menu.
 - **Bug reports:** send the log (`logs\play.log` on CNF Larp, the launcher log on VODKA; setup problems: `%LOCALAPPDATA%\ViceKBM\setup-error.log`) and say where in the game it happened.

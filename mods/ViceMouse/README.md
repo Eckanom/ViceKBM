@@ -8,7 +8,7 @@ The keyboard stays exactly as your build has it (its `controls.ini` / **F10 → 
 
 ## Download
 
-Take **`ViceMouse-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceMouse-2026.12.13.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.13/ViceMouse-2026.12.13.zip)). It contains `ViceMouse.dll`, `ViceMouse.ini` (optional settings) and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
+Take **`ViceMouse-<version>.zip`** from the [latest release](https://github.com/Eckanom/ViceKBM/releases/latest) (this version: [`ViceMouse-2026.12.14.zip`](https://github.com/Eckanom/ViceKBM/releases/download/v2026.12.14/ViceMouse-2026.12.14.zip)). It contains `ViceMouse.dll`, `ViceMouse.ini` (optional settings) and `README.txt` / `README-ru.txt`. Checksums: `SHA256SUMS.txt` in the same release.
 
 ## What it does
 
