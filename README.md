@@ -74,6 +74,8 @@ The most important ones:
 | Q / E in menus | Previous / next tab |
 | Ctrl or Backspace / Esc | Back / pause menu |
 
+**Interaction keys:** besides the keys above, interactions in the world can use **Alt, Z, Y, the mouse wheel, C, E, Ctrl and Shift**. The prompt on screen always shows which one to press.
+
 ## Which mods go together
 
 | | Vice KBM | Vice Mouse | Vice Exit | Vice Mercy |

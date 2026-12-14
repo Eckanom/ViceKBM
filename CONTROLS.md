@@ -89,6 +89,10 @@ On-screen prompts show the key that really does the action. If you rebind a key,
 
 **Map:** the mouse moves the cursor, left button sets a waypoint, the wheel zooms, hold the middle button to turn the camera. Shift centres the map, C switches 2D / 3D, R adds a marker.
 
+## Interactions
+
+Interactions in the world can use **Alt, Z, Y, the mouse wheel, C, E, Ctrl and Shift**. The prompt on screen always shows which key to press.
+
 ## Other
 
 | Where | Controls |

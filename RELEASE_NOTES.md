@@ -87,6 +87,7 @@ Everything you need to play with keyboard and mouse, with an installer that sets
 - **Fighting:** attack with the left button or R, hold Space to block, tap it just before a hit to counter.
 - **Planes and helicopters, swimming, parachutes** — all on the keyboard.
 - **Phone calls:** E answers when the notification pops up.
+- **Interaction keys:** interactions in the world can use **Alt, Z, Y, the mouse wheel, C, E, Ctrl and Shift** — the prompt on screen always shows which one.
 - **KEYBOARD tab in the game's Settings:** every action, its key and a second key. Change them while you play; the game picks them up within half a second.
 - **Takes over cleanly.** The build's own keyboard & mouse and other input mods are switched off so nothing fights over your keys. **UNINSTALL** turns them all back on. A controller works at any time.
 - **Already includes Vice Mouse and Vice Exit.**
