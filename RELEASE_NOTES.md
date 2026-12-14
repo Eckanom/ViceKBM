@@ -2,7 +2,7 @@
 
 **Keyboard and mouse for GTA VI on CNF Larp and VODKA builds.** No stick emulation, no guessing which button does what: the mouse turns the camera directly, and **the icon on the screen is the key that does the action.**
 
-This update closes the gaps from the last one: **nitrous is on the keyboard now**, you can **pick up calls with E**, melee got a real block and counter, and every key in the game's text is finally easy to read.
+This update closes the gaps from the last one: **nitrous is on the keyboard now**, you can **pick up calls with E**, melee got a real block and counter, the **button and criminal profile icons were reworked**, and the **camera is free in the shower and the wardrobe**.
 
 > **Just want to play?** Download **ViceKBM-Setup.exe**, press **INSTALL**, then **PLAY**. Updating? Press **REINSTALL / UPDATE** — your keys stay.
 
@@ -23,6 +23,13 @@ This update closes the gaps from the last one: **nitrous is on the keyboard now*
 
 ### Radio
 - **F changes the volume** while the radio is open.
+
+### Reworked icons
+- **The button icons were reworked.**
+- **The criminal profile icons were reworked too.**
+
+### Free camera in the shower and the wardrobe
+- **Look around freely with the mouse** in the shower and the wardrobe. The camera keeps out of walls, and **V** switches the distance.
 
 ### Readable prompts
 - **Every key inside a sentence** — menus and gameplay hints, WASD included — is bold white text with a black outline, so it never covers the next word. **Arrows and mouse movements** are small pictures.
